@@ -1,0 +1,12 @@
+[1107/233510.581:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
+[1107/233532.624:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 113
+[1108/000722.556:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 9
+[1108/000722.556:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 11
+[1108/000724.707:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 3
+[1108/001003.389:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 177
+[1108/001003.588:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 183
+[1108/001003.588:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 179
+[1108/001003.588:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 181
+[1108/001003.588:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 185
+[1108/001003.921:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 187
+[1108/001004.141:WARNING:spdy_session.cc(3431)] Received HEADERS for invalid stream 189
